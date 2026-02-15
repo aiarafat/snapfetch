@@ -1,0 +1,7 @@
+{
+  "name": "SnapFetch - Video Downloader",
+  "description": "A high-performance, clean UI video downloader application inspired by SaveFrom.net, supporting multiple platforms and quality selections.",
+  "requestFramePermissions": [
+    "clipboard-read"
+  ]
+}
